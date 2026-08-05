@@ -126,4 +126,5 @@ discussion, is available at `report/case_study_report.pdf`.
 ## Author
 
 Sai Mahesh Battula — Student ID: 24069723
+
 Module: 7PAM2016-0509-2025 — Generative Modelling Case Study
